@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Báo Tường An Toàn Số</title>
+    <link rel="stylesheet" href="baotuongso.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand-container">
+            <img src="1.jfif" alt="Logo" class="logo">
+            <div class="brand-text">
+                <h1>BÁO TƯỜNG AN TOÀN SỐ</h1>
+                <p>Giáo dục an toàn số cho học sinh THPT</p>
+            </div>
+        </div>
+        <div class="search-box">
+            <input type="text" placeholder="Tìm kiếm...">
+        </div>
+    </header>
+    
+    <nav>
+        <ul class="nav-list">
+            <li><div class="nav-link active" onclick="chuyenTab('trangchu', this)">TRANG CHỦ</div></li>
+            <span class="separator">|</span>
+            
+            <li><div class="nav-link" onclick="chuyenTab('antoan', this)">AN TOÀN SỐ</div></li>
+            <span class="separator">|</span>
+            
+            <li><div class="nav-link" onclick="chuyenTab('nguyhiem', this)">MỐI NGUY HIỂM</div></li>
+            <span class="separator">|</span>
+
+            <li><div class="nav-link" onclick="chuyenTab('bienphap', this)">BIỆN PHÁP</div></li>
+            <span class="separator">|</span>
+            
+            <li><div class="nav-link" onclick="chuyenTab('thongdiep', this)">THÔNG ĐIỆP TUYÊN TRUYỀN</div></li>
+            <span class="separator">|</span>
+
+            <li><div class="nav-link" onclick="chuyenTab('thongtin', this)">NHÓM THỰC HIỆN</div></li>
+            <span class="separator">|</span>
+            
+            <li><div class="nav-link" onclick="chuyenTab('gopy', this)">GÓP Ý</div></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div id="trangchu" class="content-section show">
+    <div class="trangchu-container">
+        <div class="trangchu-post">
+            <h2 class="post-title">Hành trình trở thành Công dân số an toàn</h2>
+            <img src="2.jpg" alt="An toàn mạng" class="post-image">
+            <p class="post-text">
+                Trong kỷ nguyên số, việc bảo vệ danh tính trực tuyến cũng quan trọng như việc bảo vệ ngôi nhà của bạn. 
+                Hãy bắt đầu từ những thói quen nhỏ nhất: không nhấn vào link lạ, sử dụng xác thực hai lớp và luôn tỉnh táo 
+                trước các thông tin chưa kiểm chứng. Cùng nhau, chúng ta xây dựng một cộng đồng mạng văn minh và an toàn!
+            </p>
+        </div>
+
+        <div class="login-sidebar" id="sidebar-account">
+    <div class="login-card">
+        <img src="3.png" alt="Logo" class="mini-emblem">
+        <h3 id="sidebar-title">Đăng nhập</h3>
+        <p id="sidebar-subtitle">Truy cập hệ thống học tập</p>
+        
+        <div id="login-form-fields">
+            <div class="mini-input-group">
+                <input type="text" id="username" placeholder="Tên đăng nhập ">
+            </div>
+            <div class="mini-input-group">
+                <input type="email" id="email" placeholder="Email">
+            </div>
+            <div class="mini-input-group">
+                <input type="password" placeholder="Mật khẩu">
+            </div>
+            <button class="mini-login-btn" onclick="xuLyDangNhap()">Đăng nhập</button>
+            <a href="#" class="mini-link">Đăng ký ngay</a>
+        </div>
+    </div>
+</div>
+    </div>
+        </div>
+
+        <div id="antoan" class="content-section">
+    <h2 class="title">An Toàn Thông Tin Số Là Gì?</h2>
+            <div class="mega-header">
+        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Cyber Security Banner" class="header-bg">
+        <div class="header-text">
+            <h1>CẨM NANG AN TOÀN SỐ TOÀN DIỆN</h1>
+            <p>Kiến thức - Kỹ năng - Trách nhiệm trong kỷ nguyên kết nối</p>
+        </div>
+    </div>
+    <link href="https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;600&display=swap" rel="stylesheet">
+
+        
+        <div class="v4-card-wrapper align-left">
+            <div class="apple-section-row hover-expand">
+                <div class="v4-image">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=400" alt="Concept">
+                </div>
+                <div class="v4-text">
+                    <span class="v4-tag">01. Khái niệm</span>
+                    <h3>An toàn số là gì?</h3>
+                    <p class="hint-text">Di chuột vào khung để xem chi tiết ↓</p>
+                    <div class="v4-description-hidden">
+                        <p>An toàn số (Cybersecurity) là tập hợp các biện pháp bảo vệ hệ thống mạng, thiết bị và dữ liệu khỏi các cuộc tấn công kỹ thuật số. Nó tập trung vào việc duy trì 3 trụ cột: <strong>Bảo mật</strong> (ngăn chặn truy cập trái phép), <strong>Toàn vẹn</strong> (đảm bảo dữ liệu không bị sửa đổi) và <strong>Khả dụng</strong> (hệ thống luôn hoạt động mượt mà).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="v4-card-wrapper align-right">
+            <div class="apple-section-row hover-expand">
+                <div class="v4-text">
+                    <span class="v4-tag">02. Tầm quan trọng</span>
+                    <h3>Vì sao học sinh cần An toàn số?</h3>
+                    <p class="hint-text">Di chuột vào khung để xem 5 lý do ↓</p>
+                    <div class="v4-description-hidden">
+                        <ul class="apple-v4-list">
+                            <li><strong>Dấu chân số:</strong> Mọi hành động hôm nay quyết định hình ảnh của bạn trong tương lai.</li>
+                            <li><strong>Bảo vệ tâm lý:</strong> Tự xây dựng "màng lọc" trước nạn bắt nạt và xúc phạm qua mạng.</li>
+                            <li><strong>An ninh tài chính:</strong> Cảnh giác với các chiêu trò lừa đảo chiếm đoạt tài sản tinh vi.</li>
+                            <li><strong>Quyền riêng tư:</strong> Giữ an toàn cho thông tin nhạy cảm, hình ảnh và video cá nhân.</li>
+                            <li><strong>Sàng lọc thông tin:</strong> Có tư duy phản biện để không bị dẫn dắt bởi tin giả (Fake news).</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="v4-image">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=400" alt="Why">
+                </div>
+            </div>
+        </div>
+
+        <div class="v4-card-wrapper align-left">
+            <div class="apple-section-row hover-expand">
+                <div class="v4-image">
+                    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=400" alt="Role">
+                </div>
+                <div class="v4-text">
+                    <span class="v4-tag">03. Trách nhiệm</span>
+                    <h3>Vai trò của Công dân số</h3>
+                    <p class="hint-text">Di chuột vào khung để xem 5 vai trò ↓</p>
+                    <div class="v4-description-hidden">
+                        <ul class="apple-v4-list">
+                            <li><strong>Người kiểm chứng:</strong> Không bấm share khi chưa xác thực thông tin chính thống.</li>
+                            <li><strong>Người văn minh:</strong> Lan tỏa văn hóa ứng xử tử tế, không dùng lời lẽ tiêu cực.</li>
+                            <li><strong>Người bảo vệ:</strong> Lên tiếng hoặc báo cáo khi thấy bạn bè bị tấn công mạng.</li>
+                            <li><strong>Người gác cổng:</strong> Tự giác nâng cấp bảo mật (mật khẩu, 2FA) cho chính mình.</li>
+                            <li><strong>Người truyền cảm hứng:</strong> Hướng dẫn người xung quanh cách sử dụng mạng an toàn.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+        <div id="nguyhiem" class="content-section">
+    <div class="apple-premium-container">
+        <h2 class="apple-main-title">Mối Nguy Hiểm. <span>Cạm bẫy trong kỷ nguyên số.</span></h2>
+
+        <div class="vnexpress-news-card">
+            <div class="news-header">
+                <img src="https://s1.vnecdn.net/vnexpress/restruct/i/v851/logo_default.png" alt="VnExpress" class="news-logo">
+                <span class="news-date">Tiêu điểm An toàn thông tin</span>
+            </div>
+            <div class="news-body">
+                <h3>Nguy cơ mất an toàn thông tin trong chuyển đổi số</h3>
+                <div class="news-scroll-area">
+                    <p>Theo VnExpress, khi bước vào giai đoạn chuyển đổi số, bảo vệ dữ liệu là yếu tố then chốt. Ngành tài chính ngân hàng chiếm tới <strong>90% số lượng cảnh báo</strong> tấn công mạng.</p>
+                    <p>Có 3 thách thức lớn nhất hiện nay: <strong>Bảo vệ danh tính</strong>, chống tấn công từ chối dịch vụ (DDoS) và tấn công có chủ đích (APT). Chuyển đổi số vội vàng có thể làm tăng nguy cơ vi phạm dữ liệu lên đến <strong>72%</strong>.</p>
+                </div>
+                <a href="https://vnexpress.net/nguy-co-mat-an-toan-thong-tin-trong-chuyen-doi-so-4207802.html" target="_blank" class="news-link">Đọc bài báo gốc trên VnExpress →</a>
+            </div>
+        </div>
+
+        <div class="danger-grid-v5">
+            <div class="v5-card align-left">
+                <div class="v5-img-box"><img src="4.png" alt="Phishing"></div>
+                <div class="v5-info-box">
+                    <span class="v5-number">01</span>
+                    <h3>Phishing (Giả mạo)</h3>
+                    <p class="v5-hint">Di chuột để cảnh giác ↓</p>
+                    <div class="v5-detail">Kẻ xấu tạo link giả mạo Facebook, Ngân hàng để đánh cắp mật khẩu ngay khi bạn vừa nhấn vào. Chỉ một giây lơ là nhập thông tin vào link lạ, bạn sẽ mất quyền kiểm soát tài khoản vĩnh viễn.</div>
+                </div>
+            </div>
+
+            <div class="v5-card align-right">
+                <div class="v5-info-box">
+                    <span class="v5-number">02</span>
+                    <h3>Ransomware (Tống tiền)</h3>
+                    <p class="v5-hint">Di chuột để thấy rủi ro ↓</p>
+                    <div class="v5-detail">
+                        <li>Mã độc khóa toàn bộ ảnh và tài liệu học tập của bạn, yêu cầu nộp tiền chuộc để mở lại.</li>
+                        <li>Mã hóa dữ liệu: Toàn bộ ảnh, tài liệu bị khóa chặt.</li>
+                        <li>Tống tiền: Yêu cầu trả tiền ảo (Bitcoin) để giải mã.</li>
+                        <li>Mất mát: Dù trả tiền, khả năng lấy lại dữ liệu rất thấp.</li></div>
+                </div>
+                <div class="v5-img-box"><img src="5.jfif" alt="Ransomware"></div>
+            </div>
+
+            <div class="v5-card align-left">
+                <div class="v5-img-box"><img src="6.jfif" alt="Bullying"></div>
+                <div class="v5-info-box">
+                    <span class="v5-number">03</span>
+                    <h3>Bắt nạt qua mạng</h3>
+                    <p class="v5-hint">Di chuột để xem hậu quả ↓</p>
+                    <div class="v5-detail"><li>Xúc phạm, cô lập người khác trên mạng xã hội gây tổn thương tâm lý trầm trọng cho học sinh.</li>
+                                           <li>Việc sử dụng mạng xã hội để đe dọa, nhục mạ một cá nhân gây tổn thương tinh thần sâu sắc. </li>
+                                           <li>Đừng im lặng, hãy chặn và báo cáo ngay khi gặp phải sự cố này.</li>
+                    </div>
+                </div>
+            </div>
+
+            <div class="v5-card align-right">
+                <div class="v5-info-box">
+                    <span class="v5-number">04</span>
+                    <h3>Bẫy tâm lý tinh vi</h3>
+                    <p class="v5-hint">Di chuột để nhận diện ↓</p>
+                    <div class="v5-detail">
+                        <li>Giả danh: Kẻ xấu đóng giả người thân để vay tiền gấp.</li>
+                        <li>Trúng thưởng ảo: Lừa bạn cung cấp mã OTP ngân hàng.</li>
+                        <li>Hẹn hò ảo: Tiếp cận làm quen để tống tiền qua ảnh nhạy cảm.</li></div>
+                </div>
+                <div class="v5-img-box"><img src="7.png" alt="Social"></div>
+            </div>
+
+            <div class="v5-card align-left">
+                <div class="v5-img-box"><img src="8.jpg" alt="Privacy"></div>
+                <div class="v5-info-box">
+                    <span class="v5-number">05</span>
+                    <h3>Xâm phạm riêng tư</h3>
+                    <p class="v5-hint">Di chuột để bảo vệ dữ liệu ↓</p>
+                    <div class="v5-detail">Các ứng dụng lạ âm thầm đánh cắp vị trí và ảnh cá nhân để bán cho tội phạm mạng.Dữ liệu này sau đó bị bán cho tội phạm mạng để thực hiện các hành vi phi pháp.</div>
+                </div>
+            </div>
+
+            <div class="v5-card align-right">
+                <div class="v5-info-box">
+                    <span class="v5-number">06</span>
+                    <h3>Tin giả (Fake News)</h3>
+                    <p class="v5-hint">Di chuột để kiểm chứng ↓</p>
+                    <div class="v5-detail">
+                        <li>Gây hoang mang: Lan truyền thông tin sai về dịch bệnh, chính trị.</li>
+                        <li>Lừa đảo: Tin giả về các chương trình từ thiện, học bổng ảo.</li>
+                        <li>Kỹ năng: Luôn kiểm tra nguồn tin từ các trang báo chính thống.</li></div>
+                </div>
+                <div class="v5-img-box"><img src="9.png" alt="Fake"></div>
+            </div>
+        </div>
+    </div>
+</div>
+        
+<div id="bienphap" class="content-section">
+    <div class="skills-container">
+        <div class="section-title-box">
+            <h2 class="section-main-title">CÁC BIỆN PHÁP AN TOÀN SỐ TOÀN DIỆN</h2>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-img-box">
+                    <img src="10.png" alt="Bảo mật">
+                </div>
+                <div class="skill-info">
+                    <h4>1. Thiết lập Lớp Khiên Bảo Mật (2FA)</h4>
+                    <p>Sử dụng mật khẩu mạnh và xác thực đa yếu tố để khóa chặt tài khoản khỏi hacker.</p>
+                    <button class="skill-link-btn" onclick="openDetail('modal-2fa')">Xem chi tiết →</button>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-img-box">
+                    <img src="12.jfif" alt="Lừa đảo">
+                </div>
+                <div class="skill-info">
+                    <h4>2. Kỹ Năng "Bắt Mạch" Lừa Đảo</h4>
+                    <p>Phân biệt đường link độc hại, tin nhắn mạo danh ngân hàng và bẫy tâm lý.</p>
+                    <button class="skill-link-btn" onclick="openDetail('modal-phishing')">Xem chi tiết →</button>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-img-box">
+                    <img src="14.png" alt="Dữ liệu">
+                </div>
+                <div class="skill-info">
+                    <h4>3. Bảo Vệ "Dấu Chân Số" Cá Nhân</h4>
+                    <p>Kiểm soát quyền riêng tư, hạn chế rò rỉ hình ảnh và thông tin định danh.</p>
+                    <button class="skill-link-btn" onclick="openDetail('modal-data')">Xem chi tiết →</button>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-img-box">
+                    <img src="16.png" alt="Mã độc">
+                </div>
+                <div class="skill-info">
+                    <h4>4. Phòng Chống Mã Độc & Ransomware</h4>
+                    <p>Cách tải phần mềm an toàn, tránh virus tống tiền phá hủy dữ liệu học tập.</p>
+                    <button class="skill-link-btn" onclick="openDetail('modal-malware')">Xem chi tiết →</button>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-img-box">
+                    <img src="18.jpg" alt="Bắt nạt mạng">
+                </div>
+                <div class="skill-info">
+                    <h4>5. Lá Chắn Tâm Lý & Chống Bắt Nạt</h4>
+                    <p>Quy tắc ứng xử văn minh và cách xử lý khủng hoảng khi bị tấn công mạng.</p>
+                    <button class="skill-link-btn" onclick="openDetail('modal-bullying')">Xem chi tiết →</button>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-img-box">
+                    <img src="20.jpg" alt="Tin giả">
+                </div>
+                <div class="skill-info">
+                    <h4>6. Bộ Lọc Tin Giả (Fake News)</h4>
+                    <p>Kỹ năng tra cứu, xác minh thông tin để không trở thành nạn nhân của dắt mũi dư luận.</p>
+                    <button class="skill-link-btn" onclick="openDetail('modal-fakenews')">Xem chi tiết →</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-2fa" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeDetail('modal-2fa')">&times;</span>
+            <div class="modal-body">
+                <img src="11.jfif" class="modal-img">
+                <h2>Chi tiết: Thiết lập Lớp Khiên Bảo Mật (2FA)</h2>
+                <div class="detail-text">
+                    <p><strong>1. Nguyên tắc đặt mật khẩu:</strong> Hãy từ bỏ ngay các mật khẩu như "123456" hay "ngaysinh123". Một mật khẩu mạnh cần ít nhất 12 ký tự, pha trộn chữ Hoa, chữ thường, số và ký tự đặc biệt (!@#$%). Nên dùng cấu trúc câu nói dễ nhớ.</p>
+                    <p><strong>2. Tuyệt đối không dùng chung:</strong> Mỗi tài khoản quan trọng (Email, Ngân hàng, Facebook) phải có một mật khẩu riêng biệt. Nếu một nền tảng bị sập, các tài khoản khác của bạn vẫn an toàn.</p>
+                    <p><strong>3. Kích hoạt Xác thực 2 yếu tố (2FA):</strong> Đây là lớp áo giáp thứ hai. Dù kẻ gian biết mật khẩu, chúng vẫn không thể đăng nhập nếu không có mã số được gửi về điện thoại của bạn.</p>
+                    <p><strong>4. Ứng dụng khuyên dùng:</strong> Thay vì nhận OTP qua SMS (dễ bị giả mạo trạm phát sóng), hãy dùng ứng dụng <i>Google Authenticator</i> hoặc <i>Microsoft Authenticator</i>.</p>
+                    <div class="example-box"><strong>Ví dụ thực hành:</strong> Thay vì đặt "Huy123", hãy đặt "ToiYeuLop12A@2026!". Ngay sau đó, vào mục <em>Cài đặt > Mật khẩu và Bảo mật > Bật Xác thực 2 yếu tố</em> trên Facebook.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-phishing" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeDetail('modal-phishing')">&times;</span>
+            <div class="modal-body">
+                <img src="13.png" class="modal-img">
+                <h2>Chi tiết: Kỹ Năng "Bắt Mạch" Lừa Đảo</h2>
+                <div class="detail-text">
+                    <p><strong>1. Quy tắc 3 giây:</strong> Dừng lại 3 giây trước khi nhấn vào bất kỳ đường link nào gửi qua tin nhắn SMS, Zalo hay Messenger, kể cả từ người quen.</p>
+                    <p><strong>2. Soi kỹ tên miền (URL):</strong> Kẻ gian thường làm giả tên miền rất tinh vi bằng cách sai lệch 1-2 chữ cái. Thay vì <i>facebook.com</i>, chúng sẽ dùng <i>faceb00k.com</i> hoặc <i>vietcombank-nhanqua.vn</i>.</p>
+                    <p><strong>3. Bẫy tâm lý "Khẩn cấp":</strong> Các tin nhắn lừa đảo luôn ép bạn phải hành động ngay lập tức (Ví dụ: "Tài khoản của bạn sẽ bị khóa sau 2 giờ nữa nếu không xác minh"). Các tổ chức uy tín không bao giờ làm việc qua tin nhắn dọa dẫm.</p>
+                    <p><strong>4. Tuyệt đối giữ bí mật OTP:</strong> Mã OTP là chìa khóa két sắt. Bất kỳ ai, kể cả nhân viên ngân hàng hay công an, yêu cầu bạn đọc mã OTP đều là LỪA ĐẢO 100%.</p>
+                    <div class="example-box"><strong>Ví dụ thực hành:</strong> Bạn nhận được tin nhắn "Mẹ đang bị tai nạn, chuyển gấp 5 triệu vào STK xxx". Việc cần làm là gọi điện thoại trực tiếp (gọi tiếng, không gọi video call đề phòng Deepfake) cho số của người nhà để xác minh ngay.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-data" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeDetail('modal-data')">&times;</span>
+            <div class="modal-body">
+                <img src="15.jpg" class="modal-img">
+                <h2>Chi tiết: Bảo Vệ "Dấu Chân Số" Cá Nhân</h2>
+                <div class="detail-text">
+                    <p><strong>1. Ẩn thông tin nhạy cảm:</strong> Chuyển chế độ hiển thị Số điện thoại, Email, Địa chỉ nhà, Trường học trên mạng xã hội về "Chỉ mình tôi" (Only Me). Kẻ gian có thể dùng thông tin này để vẽ sơ đồ các mối quan hệ của bạn.</p>
+                    <p><strong>2. Cẩn trọng với hình ảnh định danh:</strong> Không bao giờ đăng tải ảnh chụp Thẻ Căn cước công dân (CCCD), Bằng lái xe, Thẻ ngân hàng hay Vé máy bay (chứa mã vạch) lên mạng xã hội.</p>
+                    <p><strong>3. Quản lý quyền Ứng dụng:</strong> Thường xuyên vào Cài đặt điện thoại để kiểm tra xem có ứng dụng lạ nào đang lén lút sử dụng Camera, Micro hoặc Vị trí của bạn không. Nếu không cần thiết, hãy tắt quyền đó đi.</p>
+                    <p><strong>4. Cạm bẫy Wi-Fi công cộng:</strong> Hạn chế tối đa việc đăng nhập tài khoản ngân hàng hoặc mua sắm trực tuyến khi đang dùng Wi-Fi miễn phí ở quán cafe. Tin tặc rất dễ nghe lén dữ liệu ở các mạng không có mật khẩu này.</p>
+                    <div class="example-box"><strong>Mẹo nhỏ:</strong> Nếu bắt buộc phải gửi ảnh CCCD qua tin nhắn Zalo/Messenger để làm hồ sơ, hãy dùng tính năng "Watermark" (chèn chữ mờ ngang ảnh) ghi rõ: "Bản sao chỉ dùng để đăng ký học...", để kẻ gian không thể đem đi vay nợ mạng.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-malware" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeDetail('modal-malware')">&times;</span>
+            <div class="modal-body">
+                <img src="17.png" class="modal-img">
+                <h2>Chi tiết: Phòng Chống Mã Độc & Ransomware</h2>
+                <div class="detail-text">
+                    <p><strong>1. Cập nhật hệ điều hành:</strong> Các bản cập nhật của Windows, iOS, Android không chỉ làm mới giao diện mà chủ yếu là vá các lỗ hổng bảo mật chết người. Hãy luôn bật "Tự động cập nhật".</p>
+                    <p><strong>2. Tránh xa phần mềm Crack:</strong> Học sinh thường có thói quen tải phần mềm lậu, game crack. Đây là nguồn lây nhiễm mã độc tống tiền (Ransomware) lớn nhất. Một ngày đẹp trời, toàn bộ file Word, Excel, hình ảnh của bạn sẽ bị mã hóa và không thể mở được trừ khi trả tiền chuộc.</p>
+                    <p><strong>3. Cẩn thận với USB lạ:</strong> Không cắm bừa USB nhặt được hoặc mượn từ người lạ vào máy tính cá nhân. Hãy luôn quét Virus trước khi mở file trong USB.</p>
+                    <p><strong>4. Quy tắc sao lưu (Backup) 3-2-1:</strong> Có ít nhất 3 bản sao của dữ liệu quan trọng, lưu trên 2 thiết bị khác nhau (ví dụ 1 ổ cứng ngoài, 1 máy tính) và 1 bản lưu trên Đám mây (Google Drive/OneDrive).</p>
+                    <div class="example-box"><strong>Ví dụ thực hành:</strong> Trình duyệt web báo "Máy tính của bạn đã nhiễm 5 loại virus, hãy click vào đây để diệt" -> ĐÂY LÀ QUẢNG CÁO LỪA ĐẢO. Tuyệt đối không bấm vào, hãy đóng ngay tab đó lại. Tự dùng Windows Defender có sẵn trong máy để quét.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-bullying" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeDetail('modal-bullying')">&times;</span>
+            <div class="modal-body">
+                <img src="19.jpg" class="modal-img">
+                <h2>Chi tiết: Lá Chắn Tâm Lý & Chống Bắt Nạt Mạng</h2>
+                <div class="detail-text">
+                    <p><strong>1. Quy luật "Không phản hồi" (Don't feed the Trolls):</strong> Khi bị chửi bới, bình luận tiêu cực, cách tốt nhất là không đáp trả. Việc bạn tức giận phản ứng lại chính là mục đích của kẻ bắt nạt.</p>
+                    <p><strong>2. Kỹ năng "Lưu bằng chứng":</strong> Trước khi xóa các bình luận bôi nhọ hay tin nhắn đe dọa, hãy chụp màn hình (Screenshot) lại toàn bộ. Đây là bằng chứng quan trọng để báo cáo với nhà trường hoặc cơ quan chức năng.</p>
+                    <p><strong>3. Chặn và Báo cáo (Block & Report):</strong> Đừng ngần ngại sử dụng tính năng Chặn để cắt đứt liên lạc với kẻ độc hại. Đồng thời dùng nút "Report" (Báo cáo vi phạm) để nền tảng xóa bài viết của chúng.</p>
+                    <p><strong>4. Tìm kiếm sự trợ giúp:</strong> Đừng chịu đựng một mình. Bạn hãy chia sẻ ngay với phụ huynh, thầy cô giáo chủ nhiệm hoặc chuyên viên tâm lý trường học. Bắt nạt mạng là hành vi vi phạm pháp luật.</p>
+                    <div class="example-box"><strong>Quy tắc STOP:</strong> <strong>S</strong>top (Dừng lại, không tương tác) - <strong>T</strong>ake a screenshot (Chụp ảnh màn hình) - <strong>O</strong>ffline (Rời khỏi mạng một lúc để bình tâm) - <strong>P</strong>erson (Tìm một người lớn tin cậy để tâm sự).</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-fakenews" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeDetail('modal-fakenews')">&times;</span>
+            <div class="modal-body">
+                <img src="21.jfif" class="modal-img">
+                <h2>Chi tiết: Bộ Lọc Tin Giả (Fake News)</h2>
+                <div class="detail-text">
+                    <p><strong>1. Cảnh giác với tiêu đề "Giật tít":</strong> Tin giả thường có tiêu đề viết hoa toàn bộ, dùng nhiều dấu chấm than (!!!) và chứa các từ ngữ gây sốc, kích động cảm xúc (Sốc, Kinh hoàng, Sự thật che giấu...).</p>
+                    <p><strong>2. Kiểm tra nguồn tin (Fact-check):</strong> Đừng vội tin một bài đăng trên Facebook của một cá nhân vô danh. Hãy tìm kiếm thông tin đó trên các trang báo điện tử chính thống của Nhà nước (VTV, VnExpress, Tuổi Trẻ...). Nếu báo lớn không đăng, 99% đó là tin giả.</p>
+                    <p><strong>3. Soi hình ảnh bằng công cụ:</strong> Kẻ xấu thường lấy ảnh cắt ghép hoặc ảnh từ sự kiện cũ ở nước ngoài để lồng ghép thành sự kiện trong nước. Bạn có thể lưu ảnh đó lại và dùng tính năng <em>Google Tìm kiếm hình ảnh</em> để xem ảnh gốc xuất phát từ đâu.</p>
+                    <p><strong>4. Tuyệt đối không vội "Share":</strong> Trong không gian mạng, việc bấm Nút Chia sẻ (Share) một thông tin sai lệch có thể khiến bạn bị phạt tiền từ 5-10 triệu đồng theo quy định của pháp luật.</p>
+                    <div class="example-box"><strong>Khẩu quyết:</strong> Thấy tin sốc -> Chậm lại 1 nhịp -> Mở Google tìm từ khóa của bài viết -> Đối chiếu báo chính thống -> Chỉ bình luận hoặc chia sẻ khi đã xác thực 100%.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+        <div id="thongdiep" class="content-section">
+    <div class="hero-banner">
+        <div class="hero-overlay">
+            <h2 class="animate-drop">GÓC NHÌN SỐ & THÔNG ĐIỆP</h2>
+            <p class="animate-fade">Cập nhật những vụ việc thực tế để tự bảo vệ mình trên không gian mạng</p>
+        </div>
+    </div>
+
+    <div class="news-container">
+        <h3 class="section-title">📰 CÁC BÀI BÁO CHÍNH THỐNG</h3>
+        <div class="news-grid">
+            
+            <div class="news-item">
+                <div class="news-thumb">
+                    <img src="22.jfif" alt="Tin tức 1">
+                    <div class="news-tag tag-hot">Nóng</div>
+                </div>
+                <div class="news-body">
+                    <h4 class="news-headline">VIETNAM.NET</h4>
+                    <p class="news-why"><strong>Vì sao cần đọc:</strong> VietNamNet giúp cập nhật tin tức Việt Nam nhanh và chính thống.
+                                                                         Có nhiều chuyên mục như thời sự, kinh tế, giáo dục, công nghệ.
+                                                                         Cung cấp bài phân tích và phỏng vấn chuyên gia.
+                                                                         Dễ truy cập miễn phí trên điện thoại và máy tính.
+                                                                         Phù hợp để theo dõi thông tin xã hội hằng ngày.</p>
+                    <a href="https://vietnamnet.vn/" target="_blank" class="btn-read">Xem bài báo gốc →</a>
+                </div>
+            </div>
+
+            <div class="news-item">
+                <div class="news-thumb">
+                    <img src="23.jfif" alt="Tin tức 2">
+                    <div class="news-tag tag-warning">Cảnh báo AI</div>
+                </div>
+                <div class="news-body">
+                    <h4 class="news-headline">BÁO ĐIỆN TỬ VTV</h4>
+                    <p class="news-why"><strong>Vì sao cần đọc:</strong> Đọc báo điện tử của Đài Truyền hình Việt Nam (VTV) giúp cập nhật tin tức nhanh chóng, chính xác và chính thống.
+                                                                         Thông tin trên VTV đa dạng, từ thời sự, kinh tế đến giải trí và thể thao.
+                                                                         Báo điện tử tiện lợi, có thể đọc mọi lúc mọi nơi trên điện thoại hoặc máy tính.
+                                                                         Nội dung được kiểm duyệt kỹ, hạn chế tin giả và thông tin sai lệch.
+                                                                         Nhờ đó, người đọc nắm bắt tình hình trong nước và quốc tế một cách tin cậy.</p>
+                    <a href="https://vtv.vn/cong-nghe/thu-doan-lua-dao-moi-dung-cong-nghe-deepfake-gia-mao-nguoi-than-de-vay-tien-20230327101851216.htm" target="_blank" class="btn-read">Xem bài báo gốc →</a>
+                </div>
+            </div>
+
+            <div class="news-item">
+                <div class="news-thumb">
+                    <img src="24.png" alt="Tin tức 3">
+                    <div class="news-tag tag-legal">Pháp luật</div>
+                </div>
+                <div class="news-body">
+                    <h4 class="news-headline">BÁO PHÁP LUẬT VIỆT NAM</h4>
+                    <p class="news-why"><strong>Vì sao cần đọc:</strong> Đọc báo của Báo Pháp luật Việt Nam giúp bạn cập nhật kịp thời các quy định, chính sách và thay đổi mới trong hệ thống pháp luật.
+                                                                         Thông tin được phân tích rõ ràng, dễ hiểu, giúp người dân nắm được quyền và nghĩa vụ của mình.
+                                                                        Báo còn phản ánh nhiều vụ việc thực tế, góp phần nâng cao ý thức chấp hành pháp luật.
+                                                                        Nội dung chính thống, đáng tin cậy, hạn chế tin đồn sai lệch.
+                                                                        Nhờ đó, bạn có thêm kiến thức để bảo vệ quyền lợi bản thân và sống, làm việc đúng pháp luật.</p>
+                    <a href="https://plo.vn/" target="_blank" class="btn-read">Xem bài báo gốc →</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="media-container">
+        <div class="video-section">
+            <h3 class="section-title">🎬 VIDEO TUYÊN TRUYỀN</h3>
+            <div class="video-card">
+                <video controls poster="25.png">
+                    <source src="LỢI ÍCH - TÁC HẠI - SỬ DỤNG MẠNG XÃ HỘI AN TOÀN VÀ HIỆU QUẢ - Copy.mp4" type="video/mp4">
+                </video>
+                <div class="video-info">
+                </div>
+            </div>
+        </div>
+
+        <div class="resource-section">
+            <h3 class="section-title">📚 TÀI NGUYÊN HỖ TRỢ</h3>
+            <div class="resource-list">
+                <a href="https://www.facebook.com/govSOC/?locale=vi_VN" target="_blank" class="res-item">
+                    <i class="icon">🛡️</i>
+                    <div>
+                        <span>Cổng không gian mạng Quốc gia</span>
+                        <small>Tra cứu website lừa đảo</small>
+                    </div>
+                </a>
+                <a href="https://tinnhiemmang.vn/" target="_blank" class="res-item">
+                    <i class="icon">✅</i>
+                    <div>
+                        <span>Tín nhiệm mạng</span>
+                        <small>Xác thực tổ chức an toàn</small>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+        
+        <div id="thongtin" class="content-section">
+            <h2 class="title">Thông Tin Nhóm Thực Hiện</h2>
+            <p><h3>Thuyết trình bài Báo Tường An Toàn Số</h3></p>
+             <div class="grid-container">
+
+        <div class="habit-card">
+                    <h3>👤 Phạm Ngọc Huy</h3>
+                    <p><b>Vai trò:</b> Thiết kế website, tổng hợp nội dung, thuyết trình</p>
+                </div>
+
+        <div class="habit-card">
+                    <h3>👤 Nguyễn Thị Khánh Ngọc</h3>
+                    <p><b>Vai trò:</b> Soạn nội dung, tìm hình ảnh minh họa</p>
+                </div>
+
+        
+        <div class="habit-card">
+                     <h3>👤 Vũ Ngọc Bảo Ân</h3>
+                    <p><b>Vai trò:</b> Thuyết trình, chuẩn bị slide</p>
+                </div>        
+           
+
+        <div class="habit-card">
+                    <h3>👤 Nguyễn Ngọc Uyên Khuê</h3>
+                    <p><b>Vai trò:</b> Kiểm tra nội dung, đóng góp ý tưởng</p>
+                </div>      
+    </div>
+        </div>
+
+       <div id="gopy" class="content-section">
+    <h2 class="title">GÓP Ý XÂY DỰNG</h2>
+    <p>Mọi ý kiến đóng góp của bạn giúp Báo tường hoàn thiện hơn.</p>
+    <br>
+    <form id="form-gopy">
+        <div class="input-group">
+            <label>Tên của bạn:</label>
+            <input type="text" id="ten-gopy" placeholder="Nhập tên...">
+        </div>
+        <div class="input-group">
+            <label>Nội dung góp ý:</label>
+            <textarea id="noi-dung-gopy" rows="5" placeholder="Bạn muốn chia sẻ điều gì?"></textarea>
+        </div>
+        <button type="button" class="btn" onclick="guiGopY()">Gửi đi</button>
+    </form>
+</div>
+    </main>
+    
+
+        <footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-column about">
+            <div class="footer-logo">
+                <h3>AN TOÀN SỐ</h3>
+            </div>
+            <p>Trang thông tin giáo dục kỹ năng an toàn trên không gian mạng dành cho học sinh THPT. Hãy cùng nhau xây dựng một cộng đồng số văn minh và an toàn.</p>
+        </div>
+
+        <div class="footer-column links">
+            <h4>ĐIỀU HƯỚNG</h4>
+            <ul>
+                <li><a href="javascript:void(0)" onclick="chuyenTab('trangchu', document.querySelector('.nav-link'))">🏠 Trang chủ</a></li>
+                <li><a href="javascript:void(0)" onclick="chuyenTab('antoan', document.querySelectorAll('.nav-link')[1])">🔒 An toàn số</a></li>
+                <li><a href="javascript:void(0)" onclick="chuyenTab('nguyhiem', document.querySelectorAll('.nav-link')[2])">⚠️ Mối nguy hiểm</a></li>
+                <li><a href="javascript:void(0)" onclick="chuyenTab('bienphap', document.querySelectorAll('.nav-link')[4])">🛡️ Biện pháp</a></li>
+                <li><a href="javascript:void(0)" onclick="chuyenTab('thongdiep', document.querySelectorAll('.nav-link')[4])">📰 Tin tức & Thông điệp</a></li>
+                <li><a href="javascript:void(0)" onclick="chuyenTab('thongtin', document.querySelectorAll('.nav-link')[4])">👥 Nhóm thực hiện</a></li>
+                <li><a href="javascript:void(0)" onclick="chuyenTab('gopy', document.querySelectorAll('.nav-link')[4])">✍️ Góp ý</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column contact">
+            <h4>LIÊN HỆ</h4>
+            <div class="contact-info">
+                <p>📍 <strong></strong> Trường THPT Thanh Khê</p>
+                <p>📧 <strong>Địa Chỉ:</strong> 232 Kinh Dương Vương</p>
+                <p>⏰ <strong>Thời gian:</strong> 7:30 - 17:00 (T2 - T7)</p>
+            </div>
+        </div>
+
+        <div class="footer-column social">
+            <h4>THEO DÕI CHÚNG TÔI</h4>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/thanhkhe.edu.vn?locale=vi_VN" target="_blank" class="res-item"></a>
+                <a href="https://tkh.edu.vn/" target="_blank" class="res-item"></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+        <script>
+        function chuyenTab(tenId, theDuocChon) {
+            // 1. Ẩn tất cả các nội dung đi
+            var cacNoiDung = document.getElementsByClassName('content-section');
+            for (var i = 0; i < cacNoiDung.length; i++) {
+                cacNoiDung[i].classList.remove('show');
+            }
+
+            // 2. Bỏ màu "active" (vàng) ở tất cả các menu
+            var cacMenu = document.getElementsByClassName('nav-link');
+            for (var i = 0; i < cacMenu.length; i++) {
+                cacMenu[i].classList.remove('active');
+            }
+
+            // 3. Hiện nội dung được chọn
+            document.getElementById(tenId).classList.add('show');
+
+            // 4. Tô màu vàng cho menu được nhấn
+            theDuocChon.classList.add('active');
+        }
+
+        /* === THÊM ĐOẠN CODE NÀY ĐỂ MỞ CHI TIẾT BIỆN PHÁP === */
+    
+    // Hàm mở chi tiết (Modal)
+    function openDetail(idModal) {
+        // Chuyển display từ 'none' thành 'flex' để popup căn giữa màn hình
+        document.getElementById(idModal).style.display = 'flex';
+    }
+
+    // Hàm đóng chi tiết (Modal) khi bấm dấu X
+    function closeDetail(idModal) {
+        document.getElementById(idModal).style.display = 'none';
+    }
+
+    // Bấm ra ngoài khoảng đen để tự động đóng Modal
+    window.onclick = function(event) {
+        if (event.target.classList.contains('modal-overlay')) {
+            event.target.style.display = "none";
+        }
+    }
+
+    function xuLyDangNhap() {
+    // Lấy tên từ ô input
+    var tenNguoiDung = document.getElementById('username').value;
+    
+    if (tenNguoiDung.trim() === "") {
+        alert("Vui lòng nhập tên đăng nhập!");
+        return;
+    }
+
+    // 1. Thay đổi tiêu đề và ẩn các ô nhập liệu
+    document.getElementById('sidebar-title').innerText = "Chào mừng, " + tenNguoiDung + "!";
+    document.getElementById('sidebar-subtitle').innerText = "Bạn đã đăng nhập thành công.";
+    document.getElementById('login-form-fields').innerHTML = `
+        <div style="text-align: center; margin-top: 20px;">
+            <div style="font-size: 50px; margin-bottom: 10px;">👤</div>
+            <p>Trạng thái: <strong>Đang trực tuyến</strong></p>
+            <button class="mini-login-btn" onclick="location.reload()" style="background: #ccc; color: #333; margin-top: 15px;">Đăng xuất</button>
+        </div>
+    `;
+}
+    
+function guiGopY() {
+    // Lấy giá trị tên và nội dung
+    var ten = document.getElementById('ten-gopy').value;
+    var noidung = document.getElementById('noi-dung-gopy').value;
+
+    // Kiểm tra xem người dùng đã nhập đủ thông tin chưa
+    if (ten.trim() === "" || noidung.trim() === "") {
+        alert("Vui lòng nhập đầy đủ tên và nội dung góp ý!");
+        return;
+    }
+
+    // Thay thế toàn bộ nội dung trong form bằng lời cảm ơn
+    var vungGopY = document.getElementById('form-gopy');
+    vungGopY.innerHTML = `
+        <div style="text-align: center; padding: 40px; background: #f9f9f9; border-radius: 10px; border: 2px dashed #ffcc00;">
+            <div style="font-size: 50px; margin-bottom: 15px;">🎉</div>
+            <h3 style="color: #333;">Cảm ơn ${ten} đã góp ý!</h3>
+            <p style="color: #666;">Ý kiến của bạn đã được ghi nhận để hoàn thiện báo tường hơn.</p>
+            <button class="btn" onclick="location.reload()" style="margin-top: 15px; width: auto; padding: 10px 20px;">Gửi thêm góp ý khác</button>
+        </div>
+    `;
+}
+    </script>
+</body>
+</html>
